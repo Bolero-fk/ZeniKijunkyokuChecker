@@ -2,11 +2,16 @@ GEM
   remote: https://rubygems.org/
   specs:
     drb (2.2.3)
+    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nokogiri (1.19.8)
+      mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
+    nokogiri (1.19.8-x86_64-linux-gnu)
+      racc (~> 1.4)
+    prism (2.1.0)
     prism (2.1.0-x86_64-linux-gnu)
     racc (1.8.1)
 
